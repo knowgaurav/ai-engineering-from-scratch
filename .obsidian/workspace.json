@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "bdb23a69490d39aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "e44f9934e5cbb40f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "102acbfae9836332",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Visual-Review.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Visual-Review"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "532dcf5075423388",
+    "type": "split",
+    "children": [
+      {
+        "id": "435f61682dd661ca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c5e6d3d389e6b3a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d50c23d05f2a053f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f98386157f4ce273",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a7f8fba09a4ab761",
+    "type": "split",
+    "children": [
+      {
+        "id": "2a8150bcf5309b49",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9985220e153af51",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "06-rag/Production-RAG.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2224e7281195f25b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06-rag/Production-RAG.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8cbda35dd6bd1fc5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "aff16d260eafd80d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "db7458b97302c350",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "06-rag/Production-RAG.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "102acbfae9836332",
+  "lastOpenFiles": [
+    "Running.md",
+    "Review.md",
+    "README.md",
+    "27-skills/Portfolio.md",
+    "Python.md",
+    "PLAN.md",
+    "Visual-Review.md",
+    "sample_repo/auth.py",
+    "sample_repo/audit.py",
+    "10-hybrid-search/README.md",
+    "06-rag/README.md",
+    "05-tool-orchestration/README.md",
+    "01-llms/README.md",
+    "01-llms/chat_model.py",
+    "33-production-gotchas/diagrams/33-production-gotchas-examples.excalidraw",
+    "33-production-gotchas/diagrams/33-production-gotchas-examples.png",
+    "33-production-gotchas/diagrams/33-production-gotchas-concept.png",
+    "33-production-gotchas/diagrams/33-production-gotchas-concept.excalidraw",
+    "33-production-gotchas/diagrams",
+    "32-observability/diagrams/32-observability-examples.png",
+    "32-observability/diagrams/32-observability-examples.excalidraw",
+    "32-observability/diagrams/32-observability-concept.png",
+    "32-observability/diagrams/32-observability-concept.excalidraw",
+    "31-cost-and-latency/diagrams/31-cost-and-latency-examples.png",
+    "31-cost-and-latency/diagrams/31-cost-and-latency-examples.excalidraw",
+    "31-cost-and-latency/diagrams/31-cost-and-latency-concept.png",
+    "31-cost-and-latency/diagrams/31-cost-and-latency-concept.excalidraw",
+    "30-reliability/diagrams/30-reliability-examples.png",
+    "30-reliability/diagrams/30-reliability-concept.png",
+    "29-agent-safety/diagrams/29-agent-safety-examples.png",
+    "29-agent-safety/diagrams/29-agent-safety-concept.png",
+    "06-rag/Production-RAG.md",
+    "08-vector-search/README.md"
+  ]
+}
