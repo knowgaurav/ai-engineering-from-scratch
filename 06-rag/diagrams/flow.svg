@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img"><title>Two paths meet at retrieval</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="342" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">06</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Two paths meet at retrieval</text>
+<text x="28" y="95" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#097364">INDEXING</text>
+<rect x="28" y="108" width="200" height="76" rx="10" fill="#f1f5fa" stroke="#495f76" stroke-width="1.6"/>
+<text x="128.0" y="142.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#495f76">Policy</text>
+<text x="128.0" y="167.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Source + version</text>
+<path d="M228 146 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="262" y="108" width="200" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="362.0" y="142.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">Split</text>
+<text x="362.0" y="167.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Passages</text>
+<path d="M462 146 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="496" y="108" width="200" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="596.0" y="142.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Embed</text>
+<text x="596.0" y="167.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Text → vectors</text>
+<path d="M696 146 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="730" y="108" width="200" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="830.0" y="142.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Store</text>
+<text x="830.0" y="167.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">IDs + text + vectors</text>
+<text x="28" y="224" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#097364">QUESTION TIME</text>
+<rect x="28" y="240" width="200" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="128.0" y="274.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">Question</text>
+<text x="128.0" y="299.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Embed the query</text>
+<rect x="262" y="240" width="200" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="362.0" y="274.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Retrieve</text>
+<text x="362.0" y="299.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Filter + rank</text>
+<rect x="496" y="240" width="200" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="596.0" y="274.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Generate</text>
+<text x="596.0" y="299.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Use evidence</text>
+<rect x="730" y="240" width="200" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="830.0" y="274.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Answer</text>
+<text x="830.0" y="299.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Cite source IDs</text>
+<path d="M228 278 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M462 278 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M696 278 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M830 184 V210 H362 V237" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="595" y="202" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#495f76">Indexed passages</text>
+</svg>

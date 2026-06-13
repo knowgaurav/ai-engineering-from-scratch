@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img"><title>How a question becomes a cited answer</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="314" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">06</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">How a question becomes a cited answer</text>
+<rect x="28" y="119" width="140" height="76" rx="10" fill="#f1f5fa" stroke="#495f76" stroke-width="1.6"/>
+<text x="98.0" y="153.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#495f76">Query</text>
+<text x="98.0" y="178.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Auth + filter</text>
+<rect x="226" y="69" width="200" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="326.0" y="103.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Qdrant</text>
+<text x="326.0" y="128.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">40 dense hits</text>
+<path d="M168 157 H195 V107 H222" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M426 107 H458 V157 H490" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="226" y="176" width="200" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="326.0" y="210.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">Elasticsearch</text>
+<text x="326.0" y="235.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">40 lexical hits</text>
+<path d="M168 157 H195 V214 H222" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M426 214 H458 V157 H490" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="494" y="119" width="140" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="564.0" y="153.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">RRF</text>
+<text x="564.0" y="178.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Merge IDs</text>
+<path d="M634 157 H655" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="659" y="119" width="123" height="76" rx="10" fill="#fff1d6" stroke="#925218" stroke-width="1.6"/>
+<text x="720.5" y="153.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#925218">Rerank</text>
+<text x="720.5" y="178.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Top five</text>
+<path d="M782 157 H804" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="808" y="119" width="127" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="871.5" y="153.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Verify</text>
+<text x="871.5" y="178.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Each claim</text>
+<path d="M720 195 V256 H870 V199" fill="none" stroke="#9d4b22" stroke-width="2" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="795" y="283" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#9d4b22">Refuse if evidence fails</text>
+</svg>
