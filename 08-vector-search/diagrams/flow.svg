@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img"><title>HNSW search moves from coarse to fine</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="348" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">08</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">HNSW search moves from coarse to fine</text>
+<text x="28" y="106" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#495f76">Upper layer</text>
+<path d="M210 100 H877" fill="none" stroke="#acbdcb" stroke-width="2" stroke-linejoin="round"  />
+<circle cx="210" cy="100" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="585" cy="100" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="877" cy="100" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<text x="28" y="196" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#495f76">Middle layer</text>
+<path d="M210 190 H877" fill="none" stroke="#acbdcb" stroke-width="2" stroke-linejoin="round"  />
+<circle cx="210" cy="190" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="343" cy="190" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="585" cy="190" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="731" cy="190" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="877" cy="190" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<text x="28" y="286" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#495f76">Base layer</text>
+<path d="M210 280 H877" fill="none" stroke="#acbdcb" stroke-width="2" stroke-linejoin="round"  />
+<circle cx="210" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="288" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="343" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="430" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="520" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="585" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="660" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="731" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="807" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="877" cy="280" r="9" fill="#edf3fa" stroke="#879aac" stroke-width="2"/>
+<circle cx="210" cy="100" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<circle cx="585" cy="100" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<circle cx="585" cy="190" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<circle cx="731" cy="190" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<circle cx="731" cy="280" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<circle cx="807" cy="280" r="11" fill="#d9f4ee" stroke="#097364" stroke-width="2"/>
+<path d="M222 100 H570" fill="none" stroke="#097364" stroke-width="3" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M585 112 V175" fill="none" stroke="#097364" stroke-width="3" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M597 190 H716" fill="none" stroke="#097364" stroke-width="3" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M731 202 V265" fill="none" stroke="#097364" stroke-width="3" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M743 280 H792" fill="none" stroke="#097364" stroke-width="3" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="210" y="80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#097364">Start</text>
+<text x="396" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#097364">Long jump</text>
+<text x="807" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#097364">Nearest candidate</text>
+<text x="28" y="324" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#495f76">Illustrative path through a layered graph</text>
+</svg>
