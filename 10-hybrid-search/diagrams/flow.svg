@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img"><title>Two second places beat a single first place</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="312" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">10</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Two second places beat a single first place</text>
+<rect x="28" y="89" width="242" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="149.0" y="123.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Dense ranking</text>
+<text x="149.0" y="148.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">1. Guide    2. Payment</text>
+<rect x="28" y="199" width="242" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="149.0" y="233.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">Sparse ranking</text>
+<text x="149.0" y="258.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">1. Error    2. Payment</text>
+<path d="M270 127 H306 V163 H346" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M270 237 H306 V201 H346" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="350" y="134" width="220" height="96" rx="10" fill="#fff1d6" stroke="#925218" stroke-width="1.6"/>
+<text x="460.0" y="178.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#925218">RRF</text>
+<text x="460.0" y="203.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Add 1 / (60 + rank)</text>
+<path d="M570 182 H626" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="630" y="89" width="298" height="186" rx="10" fill="#eef9f5" stroke="#097364" stroke-width="1.6"/>
+<text x="653" y="125" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Fused ranking</text>
+<text x="653" y="166" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172d46">1. Payment</text>
+<text x="904" y="166" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#172d46">0.0323</text>
+<text x="653" y="205" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#172d46">2. Error</text>
+<text x="904" y="205" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#172d46">0.0164</text>
+<text x="653" y="244" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#172d46">2. Guide</text>
+<text x="904" y="244" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#172d46">0.0164</text>
+</svg>
