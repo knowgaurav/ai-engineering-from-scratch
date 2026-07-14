@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img"><title>Where do 8,000 tokens go?</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="272" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">16</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Where do 8,000 tokens go?</text>
+<rect x="32" y="92" width="54" height="60" rx="4" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="59.0" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#205996">1</text>
+<text x="111" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#205996">1. Instructions</text>
+<text x="111" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#172d46">500</text>
+<rect x="88" y="92" width="222" height="60" rx="4" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="199.0" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5c419c">2</text>
+<text x="295" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#5c419c">2. Prior state</text>
+<text x="295" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#172d46">2,000</text>
+<rect x="312" y="92" width="446" height="60" rx="4" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="535.0" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#097364">3</text>
+<text x="479" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#097364">3. Evidence</text>
+<text x="479" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#172d46">4,000</text>
+<rect x="760" y="92" width="54" height="60" rx="4" fill="#fff1d6" stroke="#925218" stroke-width="1.6"/>
+<text x="787.0" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#925218">4</text>
+<text x="663" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#925218">4. Question</text>
+<text x="663" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#172d46">500</text>
+<rect x="816" y="92" width="110" height="60" rx="4" fill="#f1f5fa" stroke="#495f76" stroke-width="1.6"/>
+<text x="871.0" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#495f76">5</text>
+<text x="847" y="201" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#495f76">5. Output</text>
+<text x="847" y="231" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#172d46">1,000</text>
+</svg>
