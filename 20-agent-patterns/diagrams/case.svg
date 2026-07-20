@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img"><title>Verification controls when the agent can finish</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="284" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">20</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Verification controls when the agent can finish</text>
+<rect x="28" y="95" width="200" height="76" rx="10" fill="#f1f5fa" stroke="#495f76" stroke-width="1.6"/>
+<text x="128.0" y="129.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#495f76">Read</text>
+<text x="128.0" y="154.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Locate method</text>
+<path d="M228 133 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="262" y="95" width="200" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="362.0" y="129.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Write</text>
+<text x="362.0" y="154.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Version candidate</text>
+<path d="M462 133 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="496" y="95" width="200" height="76" rx="10" fill="#fff1d6" stroke="#925218" stroke-width="1.6"/>
+<text x="596.0" y="129.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#925218">Run checks</text>
+<text x="596.0" y="154.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Isolated executor</text>
+<path d="M696 133 h31" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<rect x="730" y="95" width="200" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="830.0" y="129.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Accept</text>
+<text x="830.0" y="154.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Verified revision</text>
+<path d="M596 171 V231 H362 V175" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="478" y="257" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#495f76">Send failed checks back to the writer within the step limit</text>
+</svg>
