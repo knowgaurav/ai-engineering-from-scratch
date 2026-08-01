@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img"><title>One host manages a client for each server</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="318" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">25</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">One host manages a client for each server</text>
+<rect x="28" y="84" width="497" height="206" rx="10" fill="#f4f7fb" stroke="#aec2d6" stroke-width="1.6"/>
+<text x="54" y="168" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#172d46">Host</text>
+<text x="54" y="198" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#495f76">User + policy</text>
+<rect x="285" y="102" width="216" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="393.0" y="136.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Client A</text>
+<text x="393.0" y="161.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">MCP session</text>
+<path d="M194 186 H235 V140 H282" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M501 140 H728" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="617" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#495f76">stdio</text>
+<rect x="732" y="102" width="196" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="830.0" y="136.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Local guides</text>
+<text x="830.0" y="161.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Server</text>
+<rect x="285" y="194" width="216" height="76" rx="10" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="393.0" y="228.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#5c419c">Client B</text>
+<text x="393.0" y="253.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">MCP session</text>
+<path d="M194 186 H235 V232 H282" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M501 232 H728" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="617" y="221" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#495f76">Streamable HTTP</text>
+<rect x="732" y="194" width="196" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="830.0" y="228.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Issue tracker</text>
+<text x="830.0" y="253.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Server</text>
+</svg>
