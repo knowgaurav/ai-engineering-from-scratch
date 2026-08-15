@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="312" viewBox="0 0 960 312" role="img"><title>Circuit breaker transitions</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="310" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">30</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Circuit breaker transitions</text>
+<rect x="34" y="125" width="220" height="76" rx="10" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="144.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#097364">Closed</text>
+<text x="144.0" y="184.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Allow calls</text>
+<rect x="370" y="125" width="220" height="76" rx="10" fill="#fff1d6" stroke="#925218" stroke-width="1.6"/>
+<text x="480.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#925218">Open</text>
+<text x="480.0" y="184.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Fail fast</text>
+<rect x="706" y="125" width="220" height="76" rx="10" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="816.0" y="159.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#205996">Half-open</text>
+<text x="816.0" y="184.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500" fill="#172d46">Limit probes</text>
+<path d="M254 163 H366" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<path d="M590 163 H702" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="311" y="145" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#495f76">Failures</text>
+<text x="647" y="145" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#495f76">Cooldown</text>
+<path d="M816 125 V89 H480 V121" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="648" y="81" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#9d4b22">Probe fails</text>
+<path d="M816 201 V257 H144 V205" fill="none" stroke="#495f76" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)" />
+<text x="480" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#097364">Probe succeeds</text>
+</svg>
