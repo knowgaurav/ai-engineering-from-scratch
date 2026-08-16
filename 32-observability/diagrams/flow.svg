@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img"><title>Parallel spans share wall-clock time</title><defs><marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#495f76"/></marker></defs>
+<rect x="1" y="1" width="958" height="338" rx="16" fill="#ffffff" stroke="#d9e3eb" stroke-width="1.6"/>
+<rect x="26" y="22" width="48" height="34" rx="7" fill="#173553" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fff">32</text>
+<text x="93" y="47" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172d46">Parallel spans share wall-clock time</text>
+<path d="M180.0 104 V302" fill="none" stroke="#cbd8e3" stroke-width="1" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="180.0" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">0</text>
+<path d="M253.0 104 V302" fill="none" stroke="#cbd8e3" stroke-width="1" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="253.0" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">100</text>
+<path d="M545.0 104 V302" fill="none" stroke="#cbd8e3" stroke-width="1" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="545.0" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">500</text>
+<path d="M691.0 104 V302" fill="none" stroke="#cbd8e3" stroke-width="1" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="691.0" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">700</text>
+<path d="M910.0 104 V302" fill="none" stroke="#cbd8e3" stroke-width="1" stroke-linejoin="round"  stroke-dasharray="6 6"/>
+<text x="910.0" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">1000</text>
+<text x="28" y="92" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#495f76">Time (ms)</text>
+<text x="28" y="134" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#172d46">Retrieve</text>
+<rect x="180.0" y="110" width="73.0" height="36" rx="5" fill="#f1f5fa" stroke="#495f76" stroke-width="1.6"/>
+<text x="216.5" y="134" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#495f76">100</text>
+<text x="28" y="184" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#172d46">Logs</text>
+<rect x="253.0" y="160" width="292.0" height="36" rx="5" fill="#e6f1ff" stroke="#205996" stroke-width="1.6"/>
+<text x="399.0" y="184" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#205996">400</text>
+<text x="28" y="234" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#172d46">Metrics</text>
+<rect x="253.0" y="210" width="438.0" height="36" rx="5" fill="#f0eaff" stroke="#5c419c" stroke-width="1.6"/>
+<text x="472.0" y="234" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#5c419c">600</text>
+<text x="28" y="284" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#172d46">Summary</text>
+<rect x="691.0" y="260" width="219.0" height="36" rx="5" fill="#dff6ed" stroke="#097364" stroke-width="1.6"/>
+<text x="800.5" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#097364">300</text>
+</svg>
