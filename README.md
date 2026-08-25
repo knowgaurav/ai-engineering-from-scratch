@@ -3,23 +3,27 @@ aliases: ["AI Engineering", "Chapter index"]
 tags: [ai/home]
 ---
 
-# AI Engineering
+# AI Engineering from Scratch
 
 ![AI Engineering from Scratch](assets/banner.jpg)
 
-**10 parts · 33 chapters · 198 Python examples**
+## About
+
+A hands-on, from-scratch guide to building modern AI systems in Python. Each chapter pairs concise engineering notes and visual architecture diagrams with runnable code examples—progressing from LLM fundamentals and hybrid RAG to durable multi-agent workflows, MCP integrations, guardrails, and production observability.
+
+Default scripts run locally using scripted model replies with real LangChain and LangGraph execution, so you can trace tool calls, retrieval, memory, and control loops without needing an API key upfront.
+
+### Start Here
+- **[Setup & Running](Running.md)** — Install dependencies and run examples locally.
+- **[Visual Review](Visual-Review.md)** — Diagram-driven walkthroughs and self-check questions across all chapters and projects.
+- **[Revision Questions](Review.md)** — Concise interview and concept review notes.
+- **[All Python Examples](Python.md)** — Complete code reference formatted for reading in GitHub or Obsidian.
 
 ![Curriculum Roadmap](assets/architecture-roadmap.svg)
 
-[**Visual review**](Visual-Review.md) · 33 chapters and 7 projects. Tap a question to reveal its answer.
+## Quick Navigation · LangChain & LangGraph
 
-Start with [LangChain and LangGraph side by side](Python.md#19-06). Both agents look up `PLAN_LIMIT` in the same sample project. Follow the messages to see when the model calls a tool, how the result gets back and what ends the loop.
-
-For a short revision session, try [33 interview questions](Review.md). For the full outline, open the [curriculum](PLAN.md). Below, each chapter title opens the notes and the adjacent link opens its framework example. All six examples per chapter are readable in [Obsidian](Python.md).
-
-## LangChain and LangGraph
-
-[Set up Python](Running.md) or read the code directly. Default runs use scripted model replies with real framework execution. The [coding assistant](Python.md#27-06) combines retrieval, skill loading, approval and recovery.
+Jump straight into key patterns—or start with [LangChain and LangGraph side by side](Python.md#19-06) to trace how a model calls tools, reads results, and terminates an agent loop.
 
 | What to revise | Follow the code |
 |---|---|
