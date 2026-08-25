@@ -5,7 +5,11 @@ tags: [ai/home]
 
 # AI Engineering
 
+![AI Engineering from Scratch](assets/banner.jpg)
+
 **10 parts · 33 chapters · 198 Python examples**
+
+![Curriculum Roadmap](assets/architecture-roadmap.svg)
 
 [**Visual review**](Visual-Review.md) · 33 chapters and 7 projects. Tap a question to reveal its answer.
 
