@@ -3,6 +3,8 @@ aliases: ["AI Engineering", "Chapter index"]
 tags: [ai/home]
 ---
 
+<a id="readme-top"></a>
+
 # AI Engineering from Scratch
 
 ![AI Engineering from Scratch](assets/banner.jpg)
@@ -99,3 +101,31 @@ Jump straight into key patterns—or start with [LangChain and LangGraph side by
 - [31 · Performance and Cost Optimization](31-cost-and-latency/README.md) · [Token accounting](Python.md#31-06)
 - [32 · Observability and Monitoring](32-observability/README.md) · [Event tracing](Python.md#32-06)
 - [33 · Production Gotchas](33-production-gotchas/README.md) · [Loop limits](Python.md#33-06)
+
+## Using with Obsidian
+
+This repository is structured as a ready-to-open **Obsidian vault** (`.obsidian/` config is included):
+
+1. Clone the repository locally:
+   ```bash
+   git clone https://github.com/knowgaurav/ai-engineering-from-scratch.git
+   ```
+2. Open **Obsidian** → **Open folder as vault** → select the cloned `ai-engineering-from-scratch` folder.
+3. Start from `README.md` (chapter index), `Visual-Review.md` (interactive diagram Q&A), `Review.md` (revision questions), or `Python.md` (all runnable examples in one searchable note).
+4. Use **Graph View**, **Quick Switcher** (`Cmd/Ctrl + O`), and **Backlinks** to navigate across chapters, projects, and diagrams seamlessly.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## License
+
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Contact
+
+Gaurav Singh - [@knowgaurav01](https://twitter.com/knowgaurav01) - knowgaurav01@gmail.com
+
+Project Link: [https://github.com/knowgaurav/ai-engineering-from-scratch](https://github.com/knowgaurav/ai-engineering-from-scratch)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
